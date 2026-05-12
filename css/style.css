@@ -1,0 +1,423 @@
+/* =======================================================
+   PALETA DE CORES DO SITE
+   ======================================================= */
+
+/* 
+:root serve para criar variáveis de cores.
+Assim fica mais fácil reutilizar as mesmas cores no site inteiro.
+*/
+
+:root{
+
+    /* Azul bem claro */
+    --azul-claro: #d8ebfa;
+
+    /* Azul médio */
+    --azul-medio: #8fbce6;
+
+    /* Azul principal do site */
+    --azul-destaque: #5fa8ec;
+
+    /* Azul mais escuro */
+    --azul-escuro: #3f7fb8;
+
+    /* Branco */
+    --branco: #ffffff;
+
+    /* Cinza claro do fundo */
+    --cinza: #f5f5f5;
+
+    /* Cor padrão dos textos */
+    --texto: #2c2c2c;
+}
+
+
+/* =======================================================
+   CONFIGURAÇÕES GERAIS DO SITE
+   ======================================================= */
+
+body{
+
+    /* Cor de fundo do site */
+    background-color: var(--cinza);
+
+    /* Fonte padrão */
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* Cor padrão dos textos */
+    color: var(--texto);
+
+    /* Remove margens automáticas */
+    margin: 0;
+
+    /* Remove espaçamentos automáticos */
+    padding: 0;
+}
+
+
+/* =======================================================
+   NAVBAR / MENU SUPERIOR
+   ======================================================= */
+
+/* 
+Navbar principal do site.
+Aqui está o fundo azul em degradê.
+*/
+
+.navbar-custom{
+
+    /* Fundo degradê */
+    background: linear-gradient(90deg,
+    var(--azul-medio),
+    var(--azul-destaque));
+
+    /* Espaçamento interno */
+    padding: 18px 0;
+
+    /* Sombra abaixo da navbar */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+/* =======================================================
+   LOGO
+   ======================================================= */
+
+.logo{
+
+    /* Cor branca */
+    color: white !important;
+
+    /* Tamanho da logo */
+    font-size: 42px;
+
+    /* Deixa em negrito */
+    font-weight: bold;
+
+    /* Espaçamento entre letras */
+    letter-spacing: 2px;
+}
+
+
+/* =======================================================
+   LINKS DO MENU
+   ======================================================= */
+
+.menu-links .nav-link{
+
+    /* Cor branca */
+    color: white !important;
+
+    /* Tamanho da fonte */
+    font-size: 17px;
+
+    /* Peso da fonte */
+    font-weight: 500;
+
+    /* Animação suave */
+    transition: 0.3s;
+}
+
+
+/* 
+Quando passar o mouse nos links
+*/
+
+.menu-links .nav-link:hover{
+
+    /* Cor azul claro */
+    color: var(--azul-claro) !important;
+}
+
+
+/* =======================================================
+   BARRA DE PESQUISA
+   ======================================================= */
+
+/* Tamanho da barra de pesquisa */
+
+.pesquisa-box{
+    width: 260px;
+}
+
+
+/* Campo de pesquisa */
+
+.pesquisa-input{
+
+    /* Bordas arredondadas */
+    border-radius: 30px;
+
+    /* Remove borda padrão */
+    border: none;
+
+    /* Espaçamento interno */
+    padding: 10px 18px;
+}
+
+
+/* 
+Quando clicar dentro da pesquisa
+*/
+
+.pesquisa-input:focus{
+
+    /* Remove borda azul padrão */
+    box-shadow: none;
+}
+
+
+/* =======================================================
+   ÍCONES DO TOPO
+   ======================================================= */
+
+.icone-topo{
+
+    /* Cor branca */
+    color: white;
+
+    /* Transição suave */
+    transition: 0.3s;
+}
+
+
+/* 
+Efeito ao passar o mouse
+*/
+
+.icone-topo:hover{
+
+    /* Azul claro */
+    color: var(--azul-claro);
+
+    /* Aumenta levemente */
+    transform: scale(1.1);
+}
+
+
+/* =======================================================
+   CAPA / BANNER PRINCIPAL
+   ======================================================= */
+
+.capa{
+
+    /* Altura da tela inteira */
+    height: 100vh;
+
+    /* Espaço da navbar fixa */
+    margin-top: 145px;
+
+    /* 
+    Fundo da capa:
+    imagem + camada escura transparente
+    */
+
+    background-image:
+    linear-gradient(rgba(0,0,0,0.4),
+    rgba(0,0,0,0.4)),
+    url('./img/capa.jpg');
+
+    /* Faz a imagem ocupar toda área */
+    background-size: cover;
+
+    /* Centraliza a imagem */
+    background-position: center;
+
+    /* Cor dos textos */
+    color: white;
+}
+
+
+/* =======================================================
+   TEXTO DA CAPA
+   ======================================================= */
+
+.capa h1{
+
+    /* Tamanho gigante */
+    font-size: 80px;
+
+    /* Negrito */
+    font-weight: bold;
+
+    /* Espaço abaixo */
+    margin-bottom: 20px;
+}
+
+
+/* =======================================================
+   BOTÕES PRINCIPAIS
+   ======================================================= */
+
+.botao-principal{
+
+    /* Fundo azul */
+    background-color: var(--azul-destaque);
+
+    /* Texto branco */
+    color: white;
+
+    /* Remove borda */
+    border: none;
+
+    /* Bordas arredondadas */
+    border-radius: 10px;
+
+    /* Espaçamento interno */
+    padding: 12px 25px;
+
+    /* Animação suave */
+    transition: 0.3s;
+}
+
+
+/* 
+Efeito ao passar o mouse
+*/
+
+.botao-principal:hover{
+
+    /* Azul mais escuro */
+    background-color: var(--azul-escuro);
+
+    /* Texto branco */
+    color: white;
+
+    /* Cresce um pouco */
+    transform: scale(1.05);
+}
+
+
+/* =======================================================
+   TÍTULOS
+   ======================================================= */
+
+.titulo{
+
+    /* Azul escuro */
+    color: var(--azul-escuro);
+
+    /* Negrito */
+    font-weight: bold;
+}
+
+
+/* =======================================================
+   CARDS DOS PRODUTOS
+   ======================================================= */
+
+.produto-card{
+
+    /* Remove borda padrão */
+    border: none;
+
+    /* Bordas arredondadas */
+    border-radius: 18px;
+
+    /* Esconde excessos da imagem */
+    overflow: hidden;
+
+    /* Sombra do card */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+    /* Transição suave */
+    transition: 0.3s;
+}
+
+
+/* 
+Efeito quando passar o mouse
+*/
+
+.produto-card:hover{
+
+    /* Card sobe levemente */
+    transform: translateY(-8px);
+}
+
+
+/* =======================================================
+   IMAGENS DOS CARDS
+   ======================================================= */
+
+.card-img-top{
+
+    /* Altura fixa */
+    height: 420px;
+
+    /* Ajusta a imagem sem distorcer */
+    object-fit: cover;
+}
+
+
+/* =======================================================
+   TÍTULO DOS PRODUTOS
+   ======================================================= */
+
+.card-title{
+
+    /* Azul escuro */
+    color: var(--azul-escuro);
+
+    /* Negrito */
+    font-weight: bold;
+}
+
+
+/* =======================================================
+   TEXTO DOS PRODUTOS
+   ======================================================= */
+
+.card-text{
+
+    /* Tamanho da fonte */
+    font-size: 18px;
+
+    /* Cor cinza escura */
+    color: #555;
+}
+
+
+/* =======================================================
+   RESPONSIVIDADE
+   ======================================================= */
+
+/* 
+Quando a tela for menor que 991px
+*/
+
+@media(max-width: 991px){
+
+    /* Ajusta menu mobile */
+
+    .menu-links{
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    /* Barra de pesquisa menor */
+
+    .pesquisa-box{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    /* Logo menor */
+
+    .logo{
+        font-size: 30px;
+    }
+
+    /* Texto da capa menor */
+
+    .capa h1{
+        font-size: 50px;
+    }
+
+    /* Ajusta altura da capa */
+
+    .capa{
+        margin-top: 180px;
+    }
+
+}
