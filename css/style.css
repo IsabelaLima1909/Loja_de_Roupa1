@@ -1,423 +1,463 @@
 /* =======================================================
-   PALETA DE CORES DO SITE
-   ======================================================= */
+   RESET GERAL
+======================================================= */
 
-/* 
-:root serve para criar variáveis de cores.
-Assim fica mais fácil reutilizar as mesmas cores no site inteiro.
-*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =======================================================
+   PALETA DE CORES
+======================================================= */
 
 :root{
 
-    /* Azul bem claro */
     --azul-claro: #d8ebfa;
-
-    /* Azul médio */
     --azul-medio: #8fbce6;
-
-    /* Azul principal do site */
     --azul-destaque: #5fa8ec;
-
-    /* Azul mais escuro */
     --azul-escuro: #3f7fb8;
 
-    /* Branco */
     --branco: #ffffff;
-
-    /* Cinza claro do fundo */
     --cinza: #f5f5f5;
 
-    /* Cor padrão dos textos */
     --texto: #2c2c2c;
 }
 
 
 /* =======================================================
-   CONFIGURAÇÕES GERAIS DO SITE
-   ======================================================= */
+   CONFIGURAÇÕES GERAIS
+======================================================= */
 
 body{
 
-    /* Cor de fundo do site */
-    background-color: var(--cinza);
-
-    /* Fonte padrão */
     font-family: Arial, Helvetica, sans-serif;
 
-    /* Cor padrão dos textos */
+    background-color: var(--cinza);
+
     color: var(--texto);
-
-    /* Remove margens automáticas */
-    margin: 0;
-
-    /* Remove espaçamentos automáticos */
-    padding: 0;
 }
 
 
 /* =======================================================
-   NAVBAR / MENU SUPERIOR
-   ======================================================= */
-
-/* 
-Navbar principal do site.
-Aqui está o fundo azul em degradê.
-*/
+   NAVBAR
+======================================================= */
 
 .navbar-custom{
 
-    /* Fundo degradê */
-    background: linear-gradient(90deg,
-    var(--azul-medio),
-    var(--azul-destaque));
+    background: linear-gradient(
+        90deg,
+        var(--azul-medio),
+        var(--azul-destaque)
+    );
 
-    /* Espaçamento interno */
     padding: 18px 0;
 
-    /* Sombra abaixo da navbar */
     box-shadow: 0 4px 10px rgba(0,0,0,0.1);
 }
 
 
 /* =======================================================
    LOGO
-   ======================================================= */
+======================================================= */
 
 .logo{
 
-    /* Cor branca */
-    color: white !important;
+    color: var(--branco) !important;
 
-    /* Tamanho da logo */
     font-size: 42px;
 
-    /* Deixa em negrito */
     font-weight: bold;
 
-    /* Espaçamento entre letras */
     letter-spacing: 2px;
 }
 
 
 /* =======================================================
-   LINKS DO MENU
-   ======================================================= */
+   LOGO IMAGEM
+======================================================= */
 
-.menu-links .nav-link{
+.logo-img{
 
-    /* Cor branca */
-    color: white !important;
+    width: 180px;
 
-    /* Tamanho da fonte */
-    font-size: 17px;
+    height: auto;
 
-    /* Peso da fonte */
-    font-weight: 500;
-
-    /* Animação suave */
     transition: 0.3s;
 }
 
+.logo-img:hover{
 
-/* 
-Quando passar o mouse nos links
-*/
+    transform: scale(1.05);
+}
+
+
+/* =======================================================
+   LINKS DO MENU
+======================================================= */
+
+.menu-links .nav-link{
+
+    color: var(--branco) !important;
+
+    font-size: 17px;
+
+    font-weight: 500;
+
+    transition: 0.3s;
+}
 
 .menu-links .nav-link:hover{
 
-    /* Cor azul claro */
     color: var(--azul-claro) !important;
 }
 
 
 /* =======================================================
    BARRA DE PESQUISA
-   ======================================================= */
-
-/* Tamanho da barra de pesquisa */
+======================================================= */
 
 .pesquisa-box{
+
     width: 260px;
 }
 
-
-/* Campo de pesquisa */
-
 .pesquisa-input{
 
-    /* Bordas arredondadas */
     border-radius: 30px;
 
-    /* Remove borda padrão */
     border: none;
 
-    /* Espaçamento interno */
     padding: 10px 18px;
 }
 
-
-/* 
-Quando clicar dentro da pesquisa
-*/
-
 .pesquisa-input:focus{
 
-    /* Remove borda azul padrão */
     box-shadow: none;
 }
 
 
 /* =======================================================
-   ÍCONES DO TOPO
-   ======================================================= */
+   ÍCONES
+======================================================= */
 
 .icone-topo{
 
-    /* Cor branca */
-    color: white;
+    color: var(--branco);
 
-    /* Transição suave */
     transition: 0.3s;
 }
 
-
-/* 
-Efeito ao passar o mouse
-*/
-
 .icone-topo:hover{
 
-    /* Azul claro */
     color: var(--azul-claro);
 
-    /* Aumenta levemente */
     transform: scale(1.1);
 }
 
 
 /* =======================================================
-   CAPA / BANNER PRINCIPAL
-   ======================================================= */
+   CAPA
+======================================================= */
 
 .capa{
 
-    /* Altura da tela inteira */
-    height: 100vh;
+    min-height: 100vh;
 
-    /* Espaço da navbar fixa */
+    padding: 40px 0;
+
     margin-top: 145px;
-
-    /* 
-    Fundo da capa:
-    imagem + camada escura transparente
-    */
-
-    background-image:
-    linear-gradient(rgba(0,0,0,0.4),
-    rgba(0,0,0,0.4)),
-    url('./img/capa.jpg');
-
-    /* Faz a imagem ocupar toda área */
-    background-size: cover;
-
-    /* Centraliza a imagem */
-    background-position: center;
-
-    /* Cor dos textos */
-    color: white;
 }
 
 
 /* =======================================================
-   TEXTO DA CAPA
-   ======================================================= */
+   CARROSSEL
+======================================================= */
 
-.capa h1{
+.carrosel{
 
-    /* Tamanho gigante */
-    font-size: 80px;
+    width: 90%;
 
-    /* Negrito */
+    max-width: 1200px;
+}
+
+
+/* Caixa do carrossel */
+
+.carousel{
+
+    border-radius: 25px;
+
+    overflow: hidden;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+
+/* =======================================================
+   ITENS DO CARROSSEL
+======================================================= */
+
+.carousel-item{
+
+    position: relative;
+}
+
+.carousel-item img{
+
+    width: 100%;
+
+    height: 700px;
+
+    object-fit: cover;
+}
+
+
+/* Camada escura */
+
+.carousel-item::before{
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: rgba(0,0,0,0.35);
+
+    z-index: 1;
+}
+
+
+/* =======================================================
+   TEXTO DO CARROSSEL
+======================================================= */
+
+.carousel-caption{
+
+    z-index: 2;
+
+    bottom: 25%;
+}
+
+.carousel-caption h5{
+
+    font-size: 4rem;
+
     font-weight: bold;
 
-    /* Espaço abaixo */
-    margin-bottom: 20px;
+    color: var(--branco);
+
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+.carousel-caption p{
+
+    font-size: 1.3rem;
+
+    color: var(--branco);
 }
 
 
 /* =======================================================
-   BOTÕES PRINCIPAIS
-   ======================================================= */
+   INDICADORES
+======================================================= */
 
-.botao-principal{
+.carousel-indicators button{
 
-    /* Fundo azul */
-    background-color: var(--azul-destaque);
+    width: 12px !important;
 
-    /* Texto branco */
-    color: white;
+    height: 12px !important;
 
-    /* Remove borda */
-    border: none;
-
-    /* Bordas arredondadas */
-    border-radius: 10px;
-
-    /* Espaçamento interno */
-    padding: 12px 25px;
-
-    /* Animação suave */
-    transition: 0.3s;
+    border-radius: 50%;
 }
 
 
-/* 
-Efeito ao passar o mouse
-*/
+/* =======================================================
+   BOTÕES DO CARROSSEL
+======================================================= */
 
-.botao-principal:hover{
+.carousel-control-prev-icon,
+.carousel-control-next-icon{
 
-    /* Azul mais escuro */
-    background-color: var(--azul-escuro);
+    background-color: rgba(0,0,0,0.4);
 
-    /* Texto branco */
-    color: white;
+    padding: 25px;
 
-    /* Cresce um pouco */
-    transform: scale(1.05);
+    border-radius: 50%;
 }
 
 
 /* =======================================================
    TÍTULOS
-   ======================================================= */
+======================================================= */
 
 .titulo{
 
-    /* Azul escuro */
     color: var(--azul-escuro);
 
-    /* Negrito */
     font-weight: bold;
 }
 
 
 /* =======================================================
    CARDS DOS PRODUTOS
-   ======================================================= */
+======================================================= */
 
 .produto-card{
 
-    /* Remove borda padrão */
     border: none;
 
-    /* Bordas arredondadas */
     border-radius: 18px;
 
-    /* Esconde excessos da imagem */
     overflow: hidden;
 
-    /* Sombra do card */
     box-shadow: 0 5px 15px rgba(0,0,0,0.1);
 
-    /* Transição suave */
     transition: 0.3s;
 }
 
-
-/* 
-Efeito quando passar o mouse
-*/
-
 .produto-card:hover{
 
-    /* Card sobe levemente */
     transform: translateY(-8px);
 }
 
 
 /* =======================================================
-   IMAGENS DOS CARDS
-   ======================================================= */
+   IMAGENS DOS PRODUTOS
+======================================================= */
 
 .card-img-top{
 
-    /* Altura fixa */
+    width: 100%;
+
     height: 420px;
 
-    /* Ajusta a imagem sem distorcer */
     object-fit: cover;
 }
 
 
 /* =======================================================
    TÍTULO DOS PRODUTOS
-   ======================================================= */
+======================================================= */
 
 .card-title{
 
-    /* Azul escuro */
     color: var(--azul-escuro);
 
-    /* Negrito */
     font-weight: bold;
 }
 
 
 /* =======================================================
    TEXTO DOS PRODUTOS
-   ======================================================= */
+======================================================= */
 
 .card-text{
 
-    /* Tamanho da fonte */
     font-size: 18px;
 
-    /* Cor cinza escura */
-    color: #555;
+    color: var(--texto);
+}
+
+
+/* =======================================================
+   BOTÃO PRINCIPAL
+======================================================= */
+
+.botao-principal{
+
+    background-color: var(--azul-destaque);
+
+    color: var(--branco);
+
+    border: none;
+
+    border-radius: 10px;
+
+    padding: 12px 25px;
+
+    transition: 0.3s;
+}
+
+.botao-principal:hover{
+
+    background-color: var(--azul-escuro);
+
+    color: var(--branco);
+
+    transform: scale(1.05);
 }
 
 
 /* =======================================================
    RESPONSIVIDADE
-   ======================================================= */
+======================================================= */
 
-/* 
-Quando a tela for menor que 991px
-*/
-
-@media(max-width: 991px){
-
-    /* Ajusta menu mobile */
+@media(max-width: 992px){
 
     .menu-links{
+
         text-align: center;
+
         margin-top: 20px;
     }
 
-    /* Barra de pesquisa menor */
-
     .pesquisa-box{
+
         width: 100%;
+
         margin-bottom: 20px;
     }
 
-    /* Logo menor */
-
     .logo{
+
         font-size: 30px;
     }
 
-    /* Texto da capa menor */
+    .carousel-item img{
 
-    .capa h1{
-        font-size: 50px;
+        height: 500px;
     }
 
-    /* Ajusta altura da capa */
+    .carousel-caption h5{
+
+        font-size: 2.5rem;
+    }
+
+    .carousel-caption p{
+
+        font-size: 1rem;
+    }
 
     .capa{
+
         margin-top: 180px;
     }
+}
 
+
+@media(max-width: 768px){
+
+    .carousel-item img{
+
+        height: 450px;
+    }
+
+    .carousel-caption{
+
+        bottom: 15%;
+    }
+
+    .carousel-caption h5{
+
+        font-size: 1.8rem;
+    }
+
+    .carousel-caption p{
+
+        font-size: 0.9rem;
+    }
 }
